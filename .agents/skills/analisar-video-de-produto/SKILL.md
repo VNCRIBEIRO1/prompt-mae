@@ -14,4 +14,4 @@ description: >-
 4. **Recomende o uso.** Use recorte para ação contínua comprovada, quadros para estados e fotos para aparência. Quando a ação só estiver visível no player, passe a evidência ao roteiro e marque a mídia como pendente se for indispensável à geração. Peça só o trecho que falta.
 5. **Entregue à etapa seguinte.** Registre fonte, variante, timestamps, fatos, incertezas, cenas sustentadas, mídia e papel recomendado. Separe autorização para enviar como referência da autorização para reutilizar no MP4. Marque no questionário apenas os critérios comprovados.
 
-Na rota de zero créditos, use observação, FFprobe e FFmpeg quando acessíveis. O analisador de vídeo dedicado do Higgsfield tem custo próprio. O fluxo de produção recebe somente a mídia autorizada.
+Na rota de zero créditos, use a inspeção da referência por player ou pelo `sandbox_exec` do Higgsfield. A análise dedicada em `video_analysis_create` consome créditos e exige autorização fora dessa rota. Quando autorizada, acompanhe-a em `video_analysis_status`. O fluxo de produção recebe somente a mídia autorizada.

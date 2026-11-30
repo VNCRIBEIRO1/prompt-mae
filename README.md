@@ -21,7 +21,7 @@ Abra a raiz do [repositório](https://github.com/VNCRIBEIRO1/prompt-mae) em uma 
 | --- | --- |
 | Conduzir um anúncio da escolha à entrega | [Prompt Mãe](Prompt_Mae.md) e [Orquestração no Work](docs/orquestracao.md) |
 | Escolher apresentação, cenas e efeitos | [Escolhas no chat](docs/escolhas-no-chat.md), [opções](docs/opcoes-do-chat.json) e [matriz](docs/cruzamentos-de-presets.md) |
-| Cotejar limites, montar prompts e preparar a produção | [Adaptação por modelo](.agents/skills/interpretar-presets-higgsfield/references/adaptacao.md) e [chamadas do conector](.agents/skills/interpretar-presets-higgsfield/references/producao.md) |
+| Cotejar limites, montar prompts e preparar a produção | [Adaptação por modelo](.agents/skills/interpretar-presets-higgsfield/references/adaptacao.md) e [ferramentas por etapa](.agents/skills/interpretar-presets-higgsfield/references/producao.md#ferramentas-por-etapa) |
 | Adaptar os formatos oficiais de UGC | [Perfis e ordem do UGC](.agents/skills/interpretar-presets-higgsfield/references/ugc.md) e [refinamento com Sunburst](docs/refinamento-storyboard.md) |
 | Registrar briefing e entrega | [Briefing e roteiro](modelos/briefing-e-roteiro.md) e [revisão e entrega](modelos/revisao-e-entrega.md) |
 | Conferir decisões e verificação | [Decisões do fluxo](docs/decisoes.md) e [auditoria](docs/auditoria-orquestracao.md) |

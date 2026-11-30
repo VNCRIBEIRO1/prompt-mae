@@ -1,6 +1,6 @@
 # Orquestração no Work
 
-Use o chat para um anúncio por vez. Registre decisões, evidências e aprovações na [ficha de briefing](../modelos/briefing-e-roteiro.md).
+Use o chat para um anúncio por vez. Registre decisões, evidências e aprovações na [ficha de briefing](../modelos/briefing-e-roteiro.md). Use o [mapa do conector](../.agents/skills/interpretar-presets-higgsfield/references/producao.md#ferramentas-por-etapa) para saber qual chamada executa cada etapa e qual retorno permite avançar.
 
 | Etapa | Ação no Work | Condição para avançar |
 | --- | --- | --- |

@@ -12,7 +12,7 @@
 
 ## Medir e inspecionar
 
-Use FFprobe para medir o arquivo acessível e FFmpeg para amostrar quadros. Use arquivos temporários gerados pela própria execução. Use o sandbox do Higgsfield quando trabalhar com um ativo hospedado no fluxo dessa plataforma. Se o sandbox devolver imagens para inspeção, respeite o limite agregado publicado pela ferramenta e solicite poucos quadros por chamada. Registre o timestamp real quando a ferramenta o informar. Caso use amostragem de taxa fixa, identifique os horários como posições aproximadas e confira o ponto preciso no arquivo original.
+Para mídia no fluxo Higgsfield, use `sandbox_exec`: FFprobe mede o arquivo e FFmpeg extrai quadros. Retorne os quadros em `image_paths` e inspecione as imagens antes de registrar o veredito. Use arquivos temporários gerados pela própria execução. Use o sandbox do Higgsfield quando trabalhar com um ativo hospedado no fluxo dessa plataforma. Se o sandbox devolver imagens para inspeção, respeite o limite agregado publicado pela ferramenta e solicite poucos quadros por chamada. Registre o timestamp real quando a ferramenta o informar. Caso use amostragem de taxa fixa, identifique os horários como posições aproximadas e confira o ponto preciso no arquivo original.
 
 ```bash
 ffprobe -v error -select_streams v:0 \

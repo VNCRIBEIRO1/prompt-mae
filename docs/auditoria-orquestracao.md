@@ -14,3 +14,10 @@ Revisão de 30/11/2026. A consulta do Higgsfield abrangeu as fichas de Sunburst 
 ## Conferência do pacote
 
 Foram conferidos os arquivos, links internos, opções do questionário, inventário e pacotes de importação. A verificação foi documental e estrutural, sem instalação de plugins ou skills na conta, sem submissão de mídia e sem geração de imagens ou vídeo.
+
+## Verificação do conector no Work
+
+- As ferramentas de resolução de preset, catálogo, mídia, cotação, geração, acompanhamento, edição e entrega estão indexadas no [mapa por etapa](../.agents/skills/interpretar-presets-higgsfield/references/producao.md#ferramentas-por-etapa).
+- O catálogo retornou 80 presets fixos. A ficha do Canvas confirmou o slot `media.source_video`. O resolvedor confirmou as 26 consultas dos presets do questionário, dos seis perfis UGC, do planejador e das referências de legendas. As receitas de UGC e montagem foram lidas com suas instruções para OpenAI.
+- Uma chamada diagnóstica ao sandbox confirmou FFmpeg, FFprobe, Pillow e o planejador UGC. O planejador dividiu 31 s em 15 + 12 + 4 s. O catálogo consultado anunciou suporte ao ilimitado para Sunburst, Seedance 2.5, Seed Audio e Text to Speech V2.
+- As cotações diagnósticas, sem mídias, retornaram zero para Sunburst 21:9, 2K, qualidade média e Seedance Omni 9:16, 720p, 8 s. As cotações reais dependem dos parâmetros finais, das referências e do benefício ativo. Nenhum job de geração foi submetido.
