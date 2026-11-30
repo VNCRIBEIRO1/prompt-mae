@@ -2,6 +2,18 @@
 
 O usuário escolhe o anúncio e a direção criativa. O agente analisa as referências, seleciona combinações da [matriz de presets](cruzamentos-de-presets.md) e escreve o prompt por cena para o Higgsfield. Use o [catálogo de opções](opcoes-do-chat.json) para IDs, elegibilidade e cruzamentos. Registre as escolhas na [ficha de briefing](../modelos/briefing-e-roteiro.md).
 
+## Componentes do chat
+
+Use primeiro o componente interativo compatível com a etapa. Reaproveite cards de produtos, seletores e prévias que o conector já entregar. Para uma decisão ainda em aberto, use o seletor nativo exposto pela sessão e apresente o contexto em uma frase curta. Coloque os dados verificados no card quando ele aceitar detalhes. Se o controle oferecer só rótulos, deixe preço, variação, evidência ou impacto da escolha na mensagem junto dele.
+
+| Etapa | Controle preferido |
+| --- | --- |
+| Anúncio e variação, modalidade de acompanhamento, apresentação e aprovação | Escolha única. |
+| Textos para revisar e cenas ou efeitos compatíveis | Seleção múltipla. |
+| Roteiro, referências e resultado | Prévia nativa quando disponível. Para decisões sobre uma prévia, ofereça o controle de aprovação próprio da etapa. |
+
+Se faltar o componente adequado, mostre a mesma informação em texto e use opções numeradas quando houver uma decisão. Informe se pode escolher uma ou várias e aceite nomes, números ou voz. Um seletor de uma resposta pode servir às escolhas exclusivas. Preserve a multisseleção em uma única resposta de chat se a sessão só oferecer escolha única. Use campo livre para pedidos adicionais quando o controle permitir e aguarde a resposta antes de avançar uma escolha indispensável. Aproveite as escolhas que a pessoa já informou.
+
 ## 1. Escolha do produto
 
 Acione a Shopee quando houver busca ou anúncio a identificar. Apresente os resultados do conector no chat e, quando houver escolha em aberto, destaque até três candidatos com as informações confirmadas. Se o usuário já indicou o anúncio e a variação, confirme a correspondência e siga para a análise. Se a resposta no chat não identificar o SKU de forma inequívoca, peça só a identificação necessária.
@@ -10,7 +22,7 @@ Registre anúncio, loja, variação, quantidade, fotos disponíveis e vídeo de 
 
 ## 2. Escolha de acompanhamento
 
-Logo depois de confirmar o produto e a variação, pergunte **Quer ver alguma proposta antes de gerar ou posso seguir até a entrega?** Se quiser ver antes, ofereça só **Ver texto da narração antes** e **Ver roteiro das cenas antes**, com escolha de um ou dos dois. A skill escreve as propostas. Se não houver card, aceite os nomes ou números por voz ou texto. Se autorizar **Seguir automaticamente até a entrega**, a skill gera e monta com base nas cenas e nos efeitos escolhidos. Consulte a [revisão de textos e a autorização](../.agents/skills/interpretar-presets-higgsfield/references/acompanhamento.md).
+Logo depois de confirmar o produto e a variação, pergunte **Quer ver alguma proposta antes de gerar ou posso seguir até a entrega?** Se quiser ver antes, ofereça só **Ver texto da narração antes** e **Ver roteiro das cenas antes**, com escolha de um ou dos dois. A skill escreve as propostas. Use escolha única para a modalidade e multisseleção para os textos, conforme os componentes disponíveis. Se autorizar **Seguir automaticamente até a entrega**, a skill gera e monta com base nas cenas e nos efeitos escolhidos. Consulte a [revisão de textos e a autorização](../.agents/skills/interpretar-presets-higgsfield/references/acompanhamento.md).
 
 ## 3. Análise antes de sugerir
 
@@ -43,7 +55,7 @@ Informe o que muda entre as opções. Mostre uma recomendação com a razão con
 
 1. Filtre o catálogo pelo SKU, apresentação, referências e modelo escolhido. Os campos `requer` são cumulativos. A ausência de `apresentacoes` permite todas as apresentações. A correspondência vale somente para o SKU confirmado. Use a alternativa indicada apenas quando ela própria passar no filtro. Mostre-a com seu próprio rótulo.
 2. Ofereça normalmente de três a seis opções por multisseleção, ou menos quando só essas forem viáveis. Se só restar uma, ofereça essa opção com “Continuar sem efeito extra”. Se nenhuma for viável, apresente a alternativa verificável ou peça a referência indispensável. Adapte o rótulo ao produto, como “Mostrar a trava funcionando”, e mantenha o ID `demonstracao`.
-3. Com card disponível, use multisseleção e campo livre. Em texto ou voz, aceite números, nomes e pedidos adicionais. Registre a lista exibida antes de interpretar números. “Continuar sem efeito extra” é exclusivo. Se vier marcado com outros itens, pergunte qual intenção prevalece. Uma ideia em campo livre pode ser ligada a uma opção conhecida ou registrada como direção personalizada com a origem e a evidência correspondentes.
+3. Use o controle de seleção múltipla ou o equivalente em texto descrito acima. Registre a lista exibida antes de interpretar números. “Continuar sem efeito extra” é exclusivo. Se vier marcado com outros itens, pergunte qual intenção prevalece. Uma ideia em campo livre pode ser ligada a uma opção conhecida ou registrada como direção personalizada com a origem e a evidência correspondentes.
 4. Guarde a escolha e os IDs dos presets. Use uma lista vazia em `movimento` para indicar câmera firme ou corte determinado pelo plano. Preserve o pedido já aprovado ao revisitar uma etapa.
 
 ## 6. Ajustes que alteram o vídeo
