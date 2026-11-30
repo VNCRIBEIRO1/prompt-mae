@@ -1,0 +1,14 @@
+interface:
+  display_name: Interpretar presets do Higgsfield
+  short_description: Adapte escolhas do chat ao modelo escolhido
+  default_prompt: Use $interpretar-presets-higgsfield para adaptar as escolhas deste
+    anúncio ao modelo selecionado.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

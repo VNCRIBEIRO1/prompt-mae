@@ -1,0 +1,14 @@
+interface:
+  display_name: Analisar vídeo de produto
+  short_description: Verifique o gesto e selecione a referência de vídeo
+  default_prompt: Use $analisar-video-de-produto para verificar o anúncio, inspecionar
+    o gesto e decidir qual referência apresentar ao Prompt Mãe.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,146 @@
+{
+  "versao": 1,
+  "acompanhamento": {
+    "pergunta": "Quer ver alguma proposta antes de gerar ou posso seguir até a entrega?",
+    "apos": "produto_confirmado",
+    "modalidades": [
+      {"id": "seletivo", "rotulo": "Revisar textos"},
+      {"id": "continuo", "rotulo": "Seguir automaticamente até a entrega"}
+    ],
+    "etapas": [
+      {"id": "texto_narracao", "rotulo": "Ver texto da narração antes"},
+      {"id": "roteiro_cenas", "rotulo": "Ver roteiro das cenas antes"}
+    ],
+    "aprovacao": {
+      "pergunta": "Aprova assim?",
+      "opcoes": [
+        {"id": "aprovar", "rotulo": "Aprovar como está"},
+        {"id": "alterar", "rotulo": "Pedir alteração"}
+      ]
+    }
+  },
+  "apresentacao": [
+    {"id": "persona", "rotulo": "Persona apresentando", "requer": ["persona_viavel"]},
+    {"id": "maos", "rotulo": "Mãos demonstrando", "requer": ["interacao_com_maos_documentada"]},
+    {"id": "produto", "rotulo": "Só o produto", "requer": ["face_comprovada"]}
+  ],
+  "cenas_e_efeitos": [
+    {
+      "id": "aproximacao_suave",
+      "rotulo": "Aproximação suave",
+      "plano": "gancho",
+      "composicao": ["/hero-shot"],
+      "movimento": ["/push-in"],
+      "requer": ["face_comprovada"],
+      "essencial": "A câmera se aproxima no eixo documentado e termina estável."
+    },
+    {
+      "id": "demonstracao",
+      "rotulo": "Mostrar o produto funcionando",
+      "plano": "demonstracao",
+      "apresentacoes": ["persona", "maos"],
+      "composicao": ["/how-it-works"],
+      "movimento": [],
+      "requer": ["gesto_comprovado_em_video"],
+      "alternativa": "estados",
+      "essencial": "Manter enquadramento firme e mostrar o gesto comprovado do início ao fim."
+    },
+    {
+      "id": "estados",
+      "rotulo": "Mostrar os dois estados",
+      "plano": "demonstracao",
+      "composicao": ["/how-it-works"],
+      "movimento": [],
+      "requer": ["dois_estados_comprovados"],
+      "essencial": "Mostrar os estados em planos separados, ligados por corte."
+    },
+    {
+      "id": "detalhe_funcional",
+      "rotulo": "Close na peça ou no encaixe",
+      "plano": "detalhe",
+      "composicao": ["/feature-zoom"],
+      "movimento": ["/detail-scan"],
+      "requer": ["detalhe_funcional_visivel"],
+      "essencial": "Destacar a peça no ângulo comprovado, depois do gesto quando houver demonstração."
+    },
+    {
+      "id": "detalhe_rotulo",
+      "rotulo": "Detalhe do rótulo ou da estampa",
+      "plano": "detalhe",
+      "composicao": ["/feature-zoom"],
+      "movimento": ["/label-trace"],
+      "requer": ["rotulo_legivel"],
+      "essencial": "Percorrer o detalhe visível e terminar com o texto impresso legível."
+    },
+    {
+      "id": "detalhe_textura",
+      "rotulo": "Detalhe da textura",
+      "plano": "detalhe",
+      "composicao": ["/feature-zoom"],
+      "movimento": ["/macro-glide"],
+      "requer": ["textura_comprovada"],
+      "essencial": "Deslizar em macro sobre o material comprovado e manter o foco no detalhe."
+    },
+    {
+      "id": "revelar_kit",
+      "rotulo": "Mostrar tudo o que vem no kit",
+      "plano": "contexto",
+      "composicao": ["/bundle"],
+      "movimento": ["/pull-back"],
+      "requer": ["componentes_confirmados"],
+      "essencial": "Revelar o conjunto e manter todos os componentes e quantidades reconhecíveis."
+    },
+    {
+      "id": "abertura",
+      "rotulo": "Mostrar a abertura da embalagem",
+      "plano": "demonstracao",
+      "apresentacoes": ["persona", "maos"],
+      "composicao": ["/unboxing"],
+      "movimento": ["/topdown-dive"],
+      "requer": ["abertura_comprovada_em_video", "componentes_confirmados"],
+      "alternativa": "revelar_kit",
+      "essencial": "Mostrar a abertura em quadro firme e revelar o conteúdo comprovado depois do gesto."
+    },
+    {
+      "id": "meia_volta",
+      "rotulo": "Mostrar outros lados do produto",
+      "plano": "contexto",
+      "composicao": ["/product-angles"],
+      "movimento": ["/half-turn"],
+      "requer": ["faces_da_meia_volta_comprovadas"],
+      "alternativa": "aproximacao_suave",
+      "essencial": "Percorrer somente as faces cobertas pelas referências."
+    },
+    {
+      "id": "gancho_dinamico",
+      "rotulo": "Entrada rápida com parada na marca",
+      "plano": "gancho",
+      "composicao": ["/vertical-hook"],
+      "movimento": ["/whip-pan"],
+      "requer": ["face_comprovada", "rotulo_legivel"],
+      "essencial": "Fazer a panorâmica no gancho e estabilizar antes da leitura da marca."
+    }
+  ],
+  "ajustes": {
+    "formato": [
+      {"id": "vertical", "rotulo": "Vertical", "valor": "9:16"},
+      {"id": "quadrado", "rotulo": "Quadrado", "valor": "1:1"},
+      {"id": "horizontal", "rotulo": "Horizontal", "valor": "16:9"}
+    ],
+    "duracao": [
+      {"id": "curta", "rotulo": "8 segundos", "segundos": 8},
+      {"id": "padrao", "rotulo": "15 segundos", "segundos": 15},
+      {"id": "longa", "rotulo": "30 segundos", "segundos": 30}
+    ],
+    "voz": [
+      {"id": "sem_voz", "rotulo": "Sem locução"},
+      {"id": "voz_off", "rotulo": "Locução em off"},
+      {"id": "voz_camera", "rotulo": "Fala em câmera", "apresentacoes": ["persona"]}
+    ],
+    "texto_em_tela": [
+      {"id": "sem_texto", "rotulo": "Sem texto adicional"},
+      {"id": "destaques", "rotulo": "Destaques curtos"},
+      {"id": "legendas", "rotulo": "Legendas da fala"}
+    ]
+  }
+}
